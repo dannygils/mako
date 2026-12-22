@@ -1,9 +1,9 @@
 # Theme matching waybar
-background-color=#282c3af5
-text-color=#e5e9f0
-border-color=#7aa2f7
+background-color=#1b1a26f5
+text-color=#dcd9ec
+border-color=#b9a5ec
 border-size=2
-border-radius=8
+border-radius=12
 
 # Layout
 width=380
@@ -15,7 +15,7 @@ layer=overlay
 anchor=top-right
 
 # Typography
-font=DejaVuSansMono 11
+font=Inter, Roboto 11
 
 # Behavior
 default-timeout=5000
@@ -23,14 +23,14 @@ ignore-timeout=0
 
 # Urgency styles
 [urgency=low]
-border-color=#a9b1d6
-background-color=#20242ef5
+border-color=#8f8bab
+background-color=#16161ff5
 
 [urgency=normal]
-border-color=#7aa2f7
-background-color=#282c3af5
+border-color=#b9a5ec
+background-color=#1b1a26f5
 
 [urgency=critical]
-border-color=#f7768e
-background-color=#3c425af5
+border-color=#e88ba0
+background-color=#2a2030f5
 default-timeout=0
